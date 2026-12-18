@@ -1,8 +1,18 @@
 # Sony α7R II Firmware Reverse Engineering
 
+[简体中文](README.zh-CN.md) | [English](README.md)
+
 **Status:** Independent research project — in progress. **Not a custom-firmware release, not a flashing tool, and not a completed feature-unlock project.**
 
 [![Public Research Preview 0.1](https://img.shields.io/badge/Research%20Preview-0.1-6c4cc3)](docs/PUBLICATION-RELEASE-NOTES.md)
+
+[![在爱发电支持本项目](https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5-%E6%94%AF%E6%8C%81%E6%9C%AC%E9%A1%B9%E7%9B%AE-946CE6?style=for-the-badge)](https://afdian.com/a/jiajun2160)
+
+### 中文简介
+
+本项目是针对 **索尼 α7R II / ILCE-7RM2 固件 4.01** 的独立逆向研究，目前仍在进行中。它不是已完成的自制固件、不是刷机工具，也不是已证实可解锁相机功能的项目。研究以静态、只读方式理解固件架构、菜单系统、资源格式、事件分发与设置存储；**不提供可刷写或可启动固件**。完整中文说明见 [README.zh-CN.md](README.zh-CN.md)。
+
+支持完全自愿：[爱发电](https://afdian.com/a/jiajun2160)（直达链接，非 GitHub 原生 Sponsor 按钮）。
 
 ## Short description
 
@@ -122,3 +132,7 @@ No reuse license has been declared for this repository at this time. Public visi
 - [Sponsorship and transparency](docs/SPONSORSHIP-AND-TRANSPARENCY.md) — voluntary support and transparency.
 - [Research route tree](docs/RESEARCH-ROUTE-TREE.md) — simplified public Mermaid map of the 11 research families.
 - [Publication release notes](docs/PUBLICATION-RELEASE-NOTES.md) — scope and boundaries of this first documentation release.
+
+### 中文文档 / Chinese documentation
+
+[简体中文 README](README.zh-CN.md) · [中文贡献指南](CONTRIBUTING.zh-CN.md) · [中文开放研究任务](OPEN-RESEARCH-TASKS.zh-CN.md) · [中文项目路线图](docs/PROJECT-ROADMAP.zh-CN.md) · [中文重大发现](docs/MAJOR-DISCOVERIES.zh-CN.md) · [中文研究状态](docs/RESEARCH-STATUS.zh-CN.md) · [中文研究路线树](docs/RESEARCH-ROUTE-TREE.zh-CN.md) · [中文赞助说明](docs/SPONSORSHIP-AND-TRANSPARENCY.zh-CN.md) · [术语表](docs/术语表.zh-CN.md)

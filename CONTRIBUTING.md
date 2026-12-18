@@ -1,5 +1,7 @@
 # Contributing
 
+[English](CONTRIBUTING.md) | [简体中文](CONTRIBUTING.zh-CN.md)
+
 This project is an evidence-driven static reverse-engineering research effort. Contributions are welcome if they are reproducible, clearly sourced, and respect safety and intellectual-property boundaries.
 
 ## 1. Before you start

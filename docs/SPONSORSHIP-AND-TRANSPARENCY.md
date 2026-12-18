@@ -1,12 +1,18 @@
 # Sponsorship and Transparency
 
+[English](SPONSORSHIP-AND-TRANSPARENCY.md) | [简体中文](SPONSORSHIP-AND-TRANSPARENCY.zh-CN.md)
+
 This project is an independent research effort. There is no requirement to donate, and all research outputs remain public where legally permissible, regardless of whether someone contributes financially.
 
 ## Voluntary support link
 
 The project owner's verified canonical Afdian creator page is:
 
-**https://afdian.com/a/jiajun2160**
+[![在爱发电支持本项目](https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5-%E6%94%AF%E6%8C%81%E6%9C%AC%E9%A1%B9%E7%9B%AE-946CE6?style=for-the-badge)](https://afdian.com/a/jiajun2160)
+
+Plain-text fallback: **https://afdian.com/a/jiajun2160**
+
+This badge is a direct Afdian link, not GitHub's native Sponsor button. The native button depends on the repository Sponsorships setting.
 
 The canonical URL was verified before publication, and no unverified alias is used in this repository. If the link changes, it should be corrected rather than replaced with an unverified alternative.
 

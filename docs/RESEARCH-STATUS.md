@@ -1,5 +1,7 @@
 # Research Status
 
+[English](RESEARCH-STATUS.md) | [简体中文](RESEARCH-STATUS.zh-CN.md)
+
 **Overall project status:** `IN_PROGRESS` — architecture reconstruction has matured; functional modification of an existing camera setting has not been achieved or validated on hardware.
 
 Status vocabulary is restricted to: `COMPLETE`, `COMPLETE_WITH_LIMITATIONS`, `IN_PROGRESS`, `BLOCKED_EXTERNAL_DEPENDENCY`, `BLOCKED_EVIDENCE_GAP`, `DEFERRED`, `SUPERSEDED`, `DISPROVEN`, `NOT_STARTED`, `HISTORICALLY_REPORTED_SOURCE_INCOMPLETE`, `UNKNOWN`.

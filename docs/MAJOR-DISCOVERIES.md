@@ -1,5 +1,7 @@
 # Major Discoveries
 
+[English](MAJOR-DISCOVERIES.md) | [简体中文](MAJOR-DISCOVERIES.zh-CN.md)
+
 These summaries are written for external reverse-engineering contributors. They describe what the evidence establishes and, equally important, what it does not establish. Address-level evidence and complete internal references remain in the private research workspace.
 
 ## 1. Menu registration architecture

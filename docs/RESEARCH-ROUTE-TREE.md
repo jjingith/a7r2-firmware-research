@@ -1,5 +1,7 @@
 # Public Research Route Tree
 
+[English](RESEARCH-ROUTE-TREE.md) | [简体中文](RESEARCH-ROUTE-TREE.zh-CN.md)
+
 This diagram is a simplified, public-facing view of the project's research structure. It shows the nine major branches and their current status. It does not include internal route identifiers, addresses, private evidence references, or firmware content.
 
 Status labels: `COMPLETE`, `COMPLETE_WITH_LIMITATIONS`, `IN_PROGRESS`, `BLOCKED_EXTERNAL_DEPENDENCY`, `BLOCKED_EVIDENCE_GAP`, `DEFERRED`, `NOT_STARTED`.
