@@ -1,5 +1,7 @@
 # Open Research Tasks
 
+[English](OPEN-RESEARCH-TASKS.md) | [简体中文](OPEN-RESEARCH-TASKS.zh-CN.md)
+
 These are independent tasks suitable for external contributors. They are designed around original tooling, public methodology, documentation synthesis and reproducible verification. Proprietary firmware is **not** distributed here; any analysis of firmware content must be done by the contributor on their own lawfully obtained materials, with only original summaries or tooling contributed back.
 
 Each task lists: Task ID, research question, current evidence, expected result, existing blockers, required skill, safety boundary, deliverable format and acceptance criteria.
